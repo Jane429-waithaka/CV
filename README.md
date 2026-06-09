@@ -11,14 +11,16 @@
 Data Science trainee with foundational skills in Python, R programming, data cleaning, data manipulation, exploratory data analysis (EDA), data visualization, and introductory machine learning. Experienced in preparing, transforming, analyzing, and visualizing structured datasets to uncover patterns and support data-driven decision-making. Proficient in Git and GitHub for version control and familiar with Kobo Collect and ODK for digital data collection. Seeking a data science internship to apply analytical and technical skills to real-world data challenges while contributing to impactful projects.
 
 ### EDUCATION
-Certificate in Data Science - JKUAT Enterprise (Jomo Kenyatta University of Agriculture and Technology) | Sept 2025 – Present
-Focus: Python, R, Data Analysis, Data Visualization, Machine Learning Fundamentals
-Bachelor of Science in Biotechnology - Jomo Kenyatta University of Agriculture and Technology | 2020 – 2024
-GPA: 2nd Class Upper Division
-KCSE - Kahuhia Girls’ High School | 2016 – 2019
-GRADE B+
+
+### Certificate in Data Science - JKUAT Enterprise (Jomo Kenyatta University of Agriculture and Technology) | Sept 2025 – Present
+- Focus: Python, R, Data Analysis, Data Visualization, Machine Learning Fundamentals
+### Bachelor of Science in Biotechnology - Jomo Kenyatta University of Agriculture and Technology | 2020 – 2024
+- GPA: 2nd Class Upper Division
+### KCSE - Kahuhia Girls’ High School | 2016 – 2019
+- GRADE B+
 
 ### WORK EXPERIENCE
+
 ### Sales & Front Office Associate - Kinsin Hardware and Interior Design (July 2024 – Present)
 -	Managed client interactions and provided product guidance
 -	Prepared quotations, invoices, and maintained sales records
@@ -30,6 +32,7 @@ GRADE B+
 -	Contributed to reporting and communication
 
 ### SKILLS
+
 ###Programming
 -	Python 
 -	R Programming 
