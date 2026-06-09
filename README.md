@@ -33,7 +33,7 @@ Data Science trainee with foundational skills in Python, R programming, data cle
 
 ### SKILLS
 
-###Programming
+### Programming
 -	Python 
 -	R Programming 
 ### Data Science & Analytics
